@@ -1,0 +1,87 @@
+# car_music download queue
+# =========================
+# Add one YouTube URL per line.
+# Lines starting with # are comments (ignored, do not reset metadata context).
+# Blank lines reset the metadata context.
+#
+# Run `cm download` to process all URLs in this file.
+# Run `cm download <url>` to download a single URL without editing this file.
+#
+# ── Metadata annotations ────────────────────────────────────────────────────
+# Add a JSON object on the line immediately before a URL (or block of URLs).
+# These fields override everything else (yt-dlp, MusicBrainz, fingerprinting).
+#
+# Supported fields:
+#   "artist" — use for single-artist playlists; overrides the channel name
+#   "genre"  — always set this; genre is rarely in any music database
+#   "album"  — optional; useful if the whole playlist is one album
+#
+# Format: standard JSON on its own line, starting with {
+#   {"artist": "Celia Cruz", "genre": "Salsa"}
+#
+# The annotation applies to ALL URLs below it until a blank line resets it.
+#
+# Examples:
+#   Single artist + genre:
+#     {"artist": "Celia Cruz", "genre": "Salsa"}
+#     https://music.youtube.com/playlist?list=...
+#
+#   Genre only (mixed-artist playlist):
+#     {"genre": "Reggaeton"}
+#     https://music.youtube.com/playlist?list=...
+#     https://music.youtube.com/watch?v=...
+#
+#   No annotation (relies on yt-dlp and MusicBrainz only):
+#     https://music.youtube.com/watch?v=...
+# ────────────────────────────────────────────────────────────────────────────
+
+# Ronkalunga
+{"artist": "Ronkalunga"}
+https://music.youtube.com/playlist?list=PL8BVKNMEqT50MMVhXbj4QVVGDu7edGE8G&si=XP60eYgNfXu2qhTy
+
+# Habana de primera
+{"genre": "Salsa", "artist": "Habana de Primera"}
+https://music.youtube.com/playlist?list=PLYe-oNUPJZsy4AlP0pEYqBeLnSqXKaWUo&si=2AUVUjkMqa10P6Zi
+
+# English classics mix
+{"genre": "Classic English"}
+https://music.youtube.com/playlist?list=PL8BVKNMEqT51XFvVmeknGZIDHfDKsa4hl&si=NAOZZ8qH7BG0mZMJ
+
+# Reparto cubano 2026
+{"genre": "Cubaton"}
+https://music.youtube.com/playlist?list=PLaAHzSJ48ZAJuUzoHWSUW-A1dL3FIbz_c&si=Aj_RHsnaFR2WsqmC
+
+# Musica romantica en espanol
+{"genre": "Romantic Spanish"}
+https://music.youtube.com/playlist?list=PL8BVKNMEqT53-POF1VxS4zSytw87pBhfF&si=T67k1AsNMoMKqcSE
+
+# English POP
+{"genre": "POP English"}
+https://music.youtube.com/playlist?list=PL8BVKNMEqT52wZgw0YODYAm0GlLuyQVrW&si=WvbZzB1Fof5tVAfZ
+
+# Spain music mix
+{"genre": "Spanish music"}
+https://music.youtube.com/playlist?list=PL8BVKNMEqT51RVNkizAkXXVfrjxggop7a&si=6W50WfqXAGGSeIIH
+
+# Pop rock
+{"genre": "Pop Rock English"}
+https://music.youtube.com/playlist?list=PL8BVKNMEqT5325JrAGnjl-vOkDCPpVDez&si=VrVGLaGUL4pQiGZh
+
+# Italian favorites
+{"genre": "Italian music"}
+https://music.youtube.com/playlist?list=PL8BVKNMEqT50yLLxL420NcmzXX4WV9Zy5&si=EKF_x5_-k9tUqYKm
+
+# Soft rock
+{"genre": "Soft Rock"}
+https://music.youtube.com/playlist?list=PL8BVKNMEqT51tdpz0AO2_IbnNL4rI3tj9&si=OGqPScZcdQu_ffe2
+
+# Road trip Pop
+{"genre": "POP English"}
+https://music.youtube.com/playlist?list=PL8BVKNMEqT50RsY1sL1N3BsNSYcQgPdiE&si=XQC9BYRgVK_IZJ6i
+
+# C Tangana
+{"artist": "C Tangana"}
+https://music.youtube.com/playlist?list=PL8BVKNMEqT53rmc7rIpjiXGb4YKP6lquR&si=Zv38E6mluy01550n
+
+# All Mixed
+https://music.youtube.com/playlist?list=PL8BVKNMEqT50CMHfBOmqhi3NopsKy0mN5&si=458MZq0hq4IDcDzy
